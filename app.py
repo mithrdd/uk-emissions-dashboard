@@ -64,7 +64,7 @@ with st.sidebar:
     )
     st.markdown("---")
     st.markdown("**Built by**")
-    st.markdown("[Your Name](https://www.linkedin.com/in/mithila-r)")
+    st.markdown("[Mithila D.](https://www.linkedin.com/in/mithila-r)")
     st.markdown(
         "[GitHub repository](https://github.com/mithrdd/uk-emissions-dashboard)"
     )
