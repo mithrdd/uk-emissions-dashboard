@@ -1,0 +1,15 @@
+company,ticker,sector,report_year,revenue_gbp_m,employees,scope_1_ktco2e,scope_2_market_ktco2e,scope_2_location_ktco2e,scope_3_total_ktco2e,scope_3_cat_1_purchased_goods,scope_3_cat_11_use_of_sold_products,scope_3_cat_15_investments,net_zero_target_year,sbti_validated,tpi_alignment,source_url,notes,scope_1_2_total_ktco2e,intensity_tco2e_per_gbp_m
+Shell,SHEL.L,Oil & Gas,2024,228140.0,103000.0,50000.0,8000.0,8000.0,1084000.0,,1084000.0,,2050,No,Below 2°C,https://www.shell.com/investors/financial-reporting/annual-publications-and-disclosures.html,Scope 3 dominated by Cat 11 use of sold products. NCI: 71 gCO2e/MJ.,58000.0,254.2
+BP,BP.L,Oil & Gas,2024,153920.0,87800.0,32800.0,800.0,800.0,322000.0,,322000.0,,2050,No,Below 2°C,https://www.bp.com/en/global/corporate/sustainability/group-reporting-centre.html,Scope 3 reported is Cat 11 only (322 MtCO2). Full Scope 3 not disclosed.,33600.0,218.3
+Rio Tinto,RIO.L,Mining,2024,42735.0,57000.0,30700.0,1000.0,1000.0,574600.0,,529900.0,,2050,Yes,Below 2°C,https://www.riotinto.com/en/invest/reports/climate-reporting,Scope 3 dominated by iron ore processing (398.5 Mt) and bauxite/alumina (134 Mt). No formal Scope 3 reduction target.,31700.0,741.8
+HSBC,HSBA.L,Banks,2024,52735.0,213978.0,150.0,290.0,790.0,790.0,,,800000.0,2050,Yes,Not assessed,https://www.hsbc.com/who-we-are/esg-and-responsible-business/esg-reporting-centre,Own operations Scope 1+2+3 own ops ~1.23 MtCO2e. Financed emissions (Scope 3 Cat 15) far larger - oil/gas portfolio alone in tens of MtCO2e absolute.,440.0,8.3
+Unilever,ULVR.L,Consumer Goods,2024,50751.0,128000.0,480.0,210.0,1260.0,53000.0,32000.0,,,2039,Yes,Not assessed,https://www.unilever.com/sustainability/climate/,Scope 3 dominated by purchased goods/raw materials. SBTi validated targets. ~60% of Net Zero scope from raw materials.,690.0,13.6
+Anglo American,AAL.L,Mining,2023,,,,,,,,,,2040,Yes,1.5°C,https://www.angloamerican.com/sustainability/environment/climate-change,Pending Mithila fill from latest report,,
+SSE,SSE.L,Utilities,2024,,,,,,,,,,2050,Yes,Below 2°C,https://www.sse.com/sustainability/,Pending Mithila fill from latest report,,
+National Grid,NG.L,Utilities,2024,,,,,,,,,,2050,Yes,Below 2°C,https://www.nationalgrid.com/responsibility,Pending Mithila fill from latest report,,
+IAG,IAG.L,Airlines,2024,,,,,,,,,,2050,Yes,Below 2°C,https://www.iairgroup.com/sustainability/,Pending Mithila fill from latest report,,
+Barclays,BARC.L,Banks,2024,,,,,,,,,,2050,No,Not assessed,https://home.barclays/sustainability/,Pending Mithila fill from latest report,,
+Diageo,DGE.L,Consumer Goods,2024,,,,,,,,,,2050,Yes,Not assessed,https://www.diageo.com/en/esg,Pending Mithila fill from latest report,,
+Tesco,TSCO.L,Retail,2024,,,,,,,,,,2050,Yes,Not assessed,https://www.tescoplc.com/sustainability/,Pending Mithila fill from latest report,,
+BT Group,BT-A.L,Telecoms,2024,,,,,,,,,,2031,Yes,Not assessed,https://www.bt.com/about/digital-impact-and-sustainability,Pending Mithila fill from latest report,,
+AstraZeneca,AZN.L,Pharma,2024,,,,,,,,,,2045,Yes,Not assessed,https://www.astrazeneca.com/sustainability.html,Pending Mithila fill from latest report,,
